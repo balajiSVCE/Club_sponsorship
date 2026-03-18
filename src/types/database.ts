@@ -16,7 +16,7 @@ export type SponsorType =
   | 'other' 
   | 'gold';
 
-export type CallStatus = 'hope' | 'accepted' | 'rejected' | 'no_response';
+export type CallStatus = 'hope' | 'accepted' | 'rejected' | 'no_response' | 'invalid number';
 
 export type AttemptType = 'reschedule' | 'multiple_attempts_done';
 
